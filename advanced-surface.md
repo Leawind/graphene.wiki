@@ -116,4 +116,4 @@ surface.close();
 
 ---
 
-下一篇：[故障排除](troubleshooting.md)
+下一篇：[故障排除](troubleshooting)

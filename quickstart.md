@@ -160,4 +160,4 @@ String mountedHttpUrl = GrapheneCore.handle(MyModClient.class).httpUrl("web/inde
 
 ---
 
-下一篇：[桥接机制](bridge.md)
+下一篇：[桥接机制](bridge)

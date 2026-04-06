@@ -81,4 +81,4 @@ GrapheneScreens.setWebViewAutoCloseEnabled(screen, false);
 
 ---
 
-下一篇：[调试指南](debugging.md)
+下一篇：[调试指南](debugging)

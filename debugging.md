@@ -91,4 +91,4 @@ Graphene 通过 JVM 属性 `graphene.debug` 支持基于包前缀的调试日志
 
 ---
 
-下一篇：[高级渲染表面](advanced-surface.md)
+下一篇：[高级渲染表面](advanced-surface)

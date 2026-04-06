@@ -162,4 +162,4 @@ HTTP 服务器配置通过每个模组的 `GrapheneContainerConfig.http(...)` �
 
 ---
 
-下一篇：[快速开始](quickstart.md)
+下一篇：[快速开始](quickstart)

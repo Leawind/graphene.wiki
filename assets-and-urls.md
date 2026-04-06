@@ -127,4 +127,4 @@ String mountedHttpUrl = graphene.httpUrl("web/index.html");
 
 ---
 
-下一篇：[生命周期](lifecycle.md)
+下一篇：[生命周期](lifecycle)

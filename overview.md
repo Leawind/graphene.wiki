@@ -42,11 +42,11 @@ Graphene 使用共享运行时注册模型：
 
 ## 下一步
 
-- 安装配置与依赖管理：[安装指南](installation.md)
-- 快速上手第一个界面集成：[快速开始](quickstart.md)
-- Java 与 JS 通信协议：[桥接机制](bridge.md)
-- 高级渲染与尺寸控制：[高级渲染表面](advanced-surface.md)
+- 安装配置与依赖管理：[安装指南](installation)
+- 快速上手第一个界面集成：[快速开始](quickstart)
+- Java 与 JS 通信协议：[桥接机制](bridge)
+- 高级渲染与尺寸控制：[高级渲染表面](advanced-surface)
 
 ---
 
-下一篇：[安装指南](installation.md)
+下一篇：[安装指南](installation)
